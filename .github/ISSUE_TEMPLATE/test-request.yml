@@ -1,0 +1,37 @@
+name: Ask to test OJS Manager
+description: For journals that would like to try it on a copy of their site
+labels: [test request]
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. Do not post e-mail addresses or passwords. If your request fits this round, we reply here and agree on a private way to continue."
+  - type: input
+    id: journal
+    attributes:
+      label: Journal or organisation
+      description: A public name or website is enough.
+    validations: {required: true}
+  - type: dropdown
+    id: ojs
+    attributes:
+      label: OJS version
+      options: ["3.3", "3.4", "3.5", I do not know]
+    validations: {required: true}
+  - type: dropdown
+    id: hosting
+    attributes:
+      label: Hosting
+      options: [Shared hosting with cPanel, Shared hosting with another panel, Own server or VPS, I do not know]
+    validations: {required: true}
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to test?
+    validations: {required: true}
+  - type: checkboxes
+    id: copy
+    attributes:
+      label: Please confirm
+      options:
+        - label: I will test on a copy of the site, not on the live journal.
+          required: true

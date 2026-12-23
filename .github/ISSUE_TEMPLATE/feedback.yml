@@ -1,0 +1,28 @@
+name: Feedback or idea
+description: What would help your journal, and what is missing?
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. Please leave out e-mail addresses, passwords and manuscript details. You can write in English or Arabic / يمكنك الكتابة بالعربية."
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      options: [Journal manager or editor, Site administrator, Developer, Hosting provider, Publisher or library, Other]
+    validations: {required: true}
+  - type: dropdown
+    id: ojs
+    attributes:
+      label: OJS version
+      options: ["3.3", "3.4", "3.5", Older, I do not know]
+  - type: textarea
+    id: time
+    attributes:
+      label: Which maintenance task costs you the most time?
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your feedback
+      description: What is useful, unclear or missing? Does a tool repeat something OJS or another plugin already does well?
+    validations: {required: true}
